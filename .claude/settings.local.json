@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ls -la /Users/jddmacbook/ionis-dashboard/Screenshot*)",
+      "Bash(gh auth:*)",
+      "Bash(git config:*)",
+      "Bash(git -C /Users/jddmacbook/ionis-dashboard config user.name)",
+      "Bash(git -C /Users/jddmacbook/ionis-dashboard config --global user.name)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git init:*)",
+      "Bash(/Users/jddmacbook/ionis-dashboard/.gitignore:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
