@@ -10,7 +10,8 @@
       "Bash(ssh -T git@github.com)",
       "Bash(git init:*)",
       "Bash(/Users/jddmacbook/ionis-dashboard/.gitignore:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
     ]
   }
 }
